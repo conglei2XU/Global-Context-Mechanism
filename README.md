@@ -1,3 +1,5 @@
+
+
 # Supplementary Features of BiLSTM for Enhanced Sequence Labeling
 [Supplementary Features of BiLSTM for Enhanced Sequence Labeling](https://arxiv.org/abs/2305.19928)
 
@@ -32,7 +34,7 @@ Table 1. F1 score Improvement of the Context Mechanism on BERT
 | :----------------------: | :--------: | :--------: | :--------: | :-----------: | :-----------: | :----------: | :-------: |
 |           BERT           |    2e-5    |    2e-5    |    2e-5    |     2e-5      |     2e-5      |     1e-5     |   2e-5    |
 |          BiLSTM          |    1e-3    |    1e-3    |    1e-3    |     1e-3      |     5e-3      |     1e-3     |   5e-3    |
-| global context mechanism |    1e-4    |    1e-4    |    5e-3    |     1e-4      |     1e-4      |     13-4     |   5e-3    |
+| global context mechanism |    1e-4    |    1e-4    |    5e-3    |     1e-4      |     1e-4      |     1e-4     |   5e-3    |
 |   classification layer   |    1e-4    |    1e-4    |    1e-4    |     1e-4      |     1e-4      |     1e-4     |   1e-4    |
 
 <div align="center">
